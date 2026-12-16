@@ -231,6 +231,25 @@ so nothing here describes how often C-Mod disrupts.
 
 [![JupyterHub notebook](https://raw.githubusercontent.com/klinucsd/argus_feder/main/assets/jupyterhub-badge.svg)](examples/jupyterhub/argus_feder_cmod_vloop_disruption_jupyterhub.ipynb)
 
+### Disruptions across tokamaks: the ITPA Disruption Database
+
+The questions that matter for a reactor are cross-machine: how halo currents,
+current-quench rates and mitigation scale from one tokamak to the next. The ITPA
+Disruption Database holds one row per disruption from many tokamaks on a common
+schema, in three tables of its own — general variables, impurity injection for
+mitigation, and halo currents — and this notebook asks the MiRACL competency
+questions it was built to answer: retrieving entries by machine, shot and
+reference time, and fitting cross-machine scaling relations.
+
+Two of the questions are asked the way a physicist would put them, without
+naming the database. Two more have a caveat or a refusal as their right answer:
+some machines record some variables in a unit other than the documented one,
+which makes a raw cross-machine comparison silently wrong, and the database
+holds the disruptions each machine chose to submit, so it says nothing about how
+often any machine disrupts.
+
+[![JupyterHub notebook](https://raw.githubusercontent.com/klinucsd/argus_feder/main/assets/jupyterhub-badge.svg)](examples/jupyterhub/argus_feder_iddb_competency_jupyterhub.ipynb)
+
 ## Plasma-facing materials
 
 ### Tungsten in the divertor: what the plasma did to it
