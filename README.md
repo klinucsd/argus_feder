@@ -329,6 +329,27 @@ never measured.
 [![JupyterHub notebook](https://raw.githubusercontent.com/klinucsd/argus_feder/main/assets/jupyterhub-badge.svg)](examples/jupyterhub/argus_feder_materials_he_effect_v7_jupyterhub.ipynb)
 <!-- superseded, kept in the repo but unlinked: examples/jupyterhub/argus_feder_materials_he_effect_jupyterhub.ipynb, examples/jupyterhub/argus_feder_materials_he_effect_v2_jupyterhub.ipynb, examples/jupyterhub/argus_feder_materials_he_effect_v3_jupyterhub.ipynb, examples/jupyterhub/argus_feder_materials_he_effect_v4_jupyterhub.ipynb, examples/jupyterhub/argus_feder_materials_he_effect_v5_jupyterhub.ipynb, examples/jupyterhub/argus_feder_materials_he_effect_v6_jupyterhub.ipynb -->
 
+## Inertial confinement fusion
+
+### What a simulated NIF implosion ensemble shows: the Rocket-Piston ensemble
+
+A NIF shot is costly, so much of what is learned about an implosion comes from
+simulation. The Rocket-Piston ensemble from LLNL holds hundreds of thousands of
+runs of a three-dimensional model that represents the capsule shell as coupled
+rocket pistons. Each run varies the drive, the capsule and the low-order
+asymmetry of the drive. Each run records the outputs NIF diagnostics see, plus
+synthetic neutron images from three lines of sight.
+
+The notebook asks what controls the neutron yield, how drive asymmetry moves the
+hot spot, whether a moving hot spot costs yield once the dominant input is held
+fixed, what the neutron images of a high-yield and a typical run look like, and
+which simulations resemble a given set of measured outputs. The last question
+has a caveat as its right answer. The ensemble's files carry no units, and the
+paper's unit for residual kinetic energy does not fit the stored values, so the
+quantity is reported on its stored scale with the open question stated.
+
+[![JupyterHub notebook](https://raw.githubusercontent.com/klinucsd/argus_feder/main/assets/jupyterhub-badge.svg)](examples/jupyterhub/argus_feder_rocket_piston_jupyterhub.ipynb)
+
 ## Running on JupyterHub
 
 The JupyterHub notebooks need no install step — use the prebuilt image:
