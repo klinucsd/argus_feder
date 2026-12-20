@@ -123,4 +123,4 @@ The pixel scale differs between runs by orders of magnitude, and no unit is give
 Errors are named:
 - `UnknownName` for a variable or run that does not exist;
 - `ValueError` for a limit, bin count or `k` out of range;
-- `LakehouseError` for the service, including a missing or expired FDP token.
+- `LakehouseError` for the service, including an expired FDP token. This dataset is public: it needs no token, but a token that is present and expired is refused until renewed with `%fdp_login`.

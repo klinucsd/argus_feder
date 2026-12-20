@@ -151,8 +151,7 @@ def index_info():
     Call this before quoting a count: the counts are of submitted disruptions,
     per machine, not of each machine's disruptions.
     """
-    run = _query("SELECT * FROM disruption.ingest_runs"
-                 " WHERE package = 'ITPA Disruption Database' ORDER BY run_id DESC LIMIT 1")
+    run = _query("SELECT * FROM disruption.iddb_ingest_runs ORDER BY run_id DESC LIMIT 1")
     per_machine = _query(
         "SELECT machine, COUNT(*) AS n_entries,"
         " COUNT(*) FILTER (WHERE in_release) AS n_in_release,"

@@ -105,4 +105,4 @@ The provider produced the processed tables with in-house scripts that were not d
 
 Errors are named:
 - `UnknownName` for a column, channel, file, sequence or test that does not exist; the message lists what does;
-- `LakehouseError` for the service, including a missing or expired FDP token.
+- `LakehouseError` for the service, including an expired FDP token. This dataset is public: it needs no token, but a token that is present and expired is refused until renewed with `%fdp_login`.
